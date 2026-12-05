@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """
-Comprehensive leak-free validation & slide-ready figures for the
+Comprehensive leak-free validation and presentation figures for the
 4-Biome Microbial Ecological Corridor (Human Gut <-> Wastewater <-> Freshwater <-> Ag. Soil)
 
 Checks performed:
 1. Fisher's exact test & Odds Ratio for wastewater taxonomic mediation (5%, 10%, 20% prev)
 2. Generalist-exclusion sensitivity test across Aitchison, Bray-Curtis, and Jaccard
 3. Squared-distance (d^2) cross-study k-NN betweenness sweep (k = 5, 10, 15, 20) + study-level perms
-4. Asymmetric containment & NNLS source-sink biome mixing
-5. Study-colored PCoA diagnostic & 4-biome intersection/mediation figures
+4. Asymmetric containment and NNLS source-sink biome mixing
+5. Study-colored PCoA diagnostic and 4-biome intersection/mediation figures
 """
 
 import os
