@@ -30,7 +30,7 @@ Microbial Ecological Corridor metrics on processed MGnify tables:
 
 ### 04_validation_and_figures:
 
-Validation and slide-ready figures for the
+Validation and presentation figures for the
 4-Biome Microbial Ecological Corridor (Human Gut <-> Wastewater <-> Freshwater <-> Ag. Soil)
 
 Checks performed:
