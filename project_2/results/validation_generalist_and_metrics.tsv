@@ -1,0 +1,10 @@
+feature_set	n_genera	metric	ww_gain_gut_fw	ww_gain_gut_soil	fw_gain_gut_soil	d_gut_soil
+All Genera	1164	Aitchison	2.7667	3.6565	1.5913	73.3478
+All Genera	1164	Bray-Curtis	0.0396	0.0358	0.0341	0.9947
+All Genera	1164	Jaccard	0.1114	0.0961	0.0777	0.9779
+Exclude Ubiquitous Generalists	1162	Aitchison	2.8084	3.6938	1.5946	73.196
+Exclude Ubiquitous Generalists	1162	Bray-Curtis	0.0394	0.0356	0.0343	0.9948
+Exclude Ubiquitous Generalists	1162	Jaccard	0.1116	0.0958	0.0776	0.9789
+Exclude All 4-Biome Core Genera	1137	Aitchison	0.9832	1.8408	-0.3853	68.2078
+Exclude All 4-Biome Core Genera	1137	Bray-Curtis	0.0361	0.0327	0.0357	0.9975
+Exclude All 4-Biome Core Genera	1137	Jaccard	0.1061	0.0879	0.0786	0.9874

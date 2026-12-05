@@ -1,0 +1,16 @@
+intersection	k_biomes	type	n_genera
+Wastewater ∩ Freshwater ∩ Ag. Soil	3	Adjacent Corridor Step	243
+Wastewater ∩ Freshwater	2	Adjacent Corridor Step	163
+Wastewater	1	Biome Specialist	149
+Ag. Soil	1	Biome Specialist	115
+Freshwater	1	Biome Specialist	92
+Freshwater ∩ Ag. Soil	2	Adjacent Corridor Step	41
+Human Gut	1	Biome Specialist	37
+Wastewater ∩ Ag. Soil	2	Non-Adjacent Jump	29
+Human Gut ∩ Wastewater ∩ Freshwater ∩ Ag. Soil	4	All 4 Biomes (Core/Ubiquitous)	27
+Human Gut ∩ Wastewater	2	Adjacent Corridor Step	27
+Human Gut ∩ Wastewater ∩ Ag. Soil	3	Non-Adjacent Jump	27
+Human Gut ∩ Ag. Soil	2	Non-Adjacent Jump	14
+Human Gut ∩ Wastewater ∩ Freshwater	3	Adjacent Corridor Step	13
+Human Gut ∩ Freshwater ∩ Ag. Soil	3	Non-Adjacent Jump	1
+Human Gut ∩ Freshwater	2	Non-Adjacent Jump	0

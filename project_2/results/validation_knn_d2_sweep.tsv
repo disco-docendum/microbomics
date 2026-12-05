@@ -1,0 +1,5 @@
+k	btwn_human_gut	btwn_wastewater	btwn_freshwater	btwn_ag_soil	p_ww_btwn_study_perm	p_trans_btwn_study_perm	p_ww_gain_gut_soil_perm
+5	0.00086	0.00025	1e-05	0.00118			
+10	0.00056	6e-05	0.0	0.00091	0.986	0.999	0.1429
+15	0.00049	5e-05	0.0	0.00077			
+20	0.00067	5e-05	3e-05	0.00041			

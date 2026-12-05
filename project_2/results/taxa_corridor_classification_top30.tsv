@@ -1,0 +1,31 @@
+genus	category	n_active_biomes	peak_biome	bridge_log2_enrichment	prev_human_gut	prev_wastewater	prev_freshwater	prev_agricultural_soil	mean_human_gut	mean_wastewater	mean_freshwater	mean_agricultural_soil
+Acidobacteria|Vicinamibacter	Directional Corridor Bridge	2	agricultural_soil	-2.168	0.0	0.05	0.174	0.653	0.0	1e-06	0.000217	0.000989
+Actinobacteria|Actinomyces	Ubiquitous (Biome-Skewed)	4	human_gut	-3.887	0.571	0.464	0.194	0.137	0.00218	0.000136	2.8e-05	0.000282
+Actinobacteria|Agromyces	Directional Corridor Bridge	2	agricultural_soil	-6.439	0.006	0.05	0.142	0.597	1e-06	1e-06	6.2e-05	0.005627
+Actinobacteria|Atopobium	Disjunct / Non-Adjacent	3	wastewater	4.279	0.343	0.293	0.065	0.137	0.000246	0.006189	1.4e-05	7.1e-05
+Actinobacteria|Bifidobacterium	Ubiquitous (Biome-Skewed)	4	human_gut	-3.509	0.697	0.593	0.142	0.153	0.0176	0.001535	3.7e-05	0.00032
+Actinobacteria|Brachybacterium	Specialist (Wastewater)	1	wastewater	2.724	0.017	0.121	0.026	0.081	1e-06	0.000359	5e-06	5.2e-05
+Actinobacteria|Collinsella	Ubiquitous (Biome-Skewed)	4	human_gut	-2.421	0.503	0.364	0.11	0.129	0.00066	0.000124	2.8e-05	0.000163
+Actinobacteria|Corynebacterium	Ubiquitous (Biome-Skewed)	4	human_gut	-1.356	0.371	0.507	0.116	0.137	0.000251	8.5e-05	1.9e-05	1.9e-05
+Actinobacteria|Dietzia	Directional Corridor Bridge	2	wastewater	4.891	0.011	0.386	0.161	0.04	2e-06	0.00044	7.4e-05	1.3e-05
+Actinobacteria|Eggerthella	Directional Corridor Bridge	2	human_gut	-2.383	0.263	0.25	0.052	0.0	0.000173	2.8e-05	4e-06	0.0
+Actinobacteria|Enterorhabdus	Disjunct / Non-Adjacent	3	human_gut	-4.341	0.291	0.121	0.052	0.113	0.000313	9e-06	1e-05	9.5e-05
+Actinobacteria|Gaiella	Directional Corridor Bridge	3	agricultural_soil	-2.382	0.0	0.557	0.6	1.0	0.0	0.000407	0.003308	0.019373
+Actinobacteria|Georgenia	Disjunct / Non-Adjacent	2	agricultural_soil	-0.354	0.006	0.114	0.071	0.121	1e-06	4.8e-05	5e-06	6.6e-05
+Actinobacteria|Glycomyces	Specialist (Ag. Soil)	1	agricultural_soil	-5.452	0.0	0.021	0.032	0.21	0.0	0.0	2e-06	0.000173
+Actinobacteria|Gordonia	Directional Corridor Bridge	2	wastewater	4.172	0.0	0.7	0.219	0.097	0.0	0.000712	0.000325	5.6e-05
+Actinobacteria|Gordonibacter	Directional Corridor Bridge	2	human_gut	0.033	0.137	0.214	0.045	0.016	3e-05	1.2e-05	2.2e-05	3e-06
+Actinobacteria|Ilumatobacter	Directional Corridor Bridge	3	freshwater	2.468	0.0	0.45	0.606	0.637	0.0	0.000131	0.0054	0.000998
+Actinobacteria|Kocuria	Directional Corridor Bridge	3	agricultural_soil	-3.98	0.04	0.129	0.123	0.379	7e-06	2.3e-05	1.8e-05	0.000679
+Actinobacteria|Libanicoccus	Rare (<10% prev)	0	human_gut	-2.033	0.051	0.043	0.006	0.008	1.6e-05	2e-06	0.0	0.0
+Actinobacteria|Luedemannella	Directional Corridor Bridge	2	agricultural_soil	-5.153	0.006	0.05	0.187	0.806	1e-06	1e-06	4e-05	0.001513
+Actinobacteria|Mycobacterium	Directional Corridor Bridge	3	freshwater	3.136	0.029	0.964	0.942	1.0	8e-06	0.008609	0.031287	0.004529
+Actinobacteria|Nocardioides	Directional Corridor Bridge	3	agricultural_soil	-2.33	0.011	0.686	0.516	1.0	2e-06	0.001584	0.002921	0.022665
+Actinobacteria|Olsenella	Directional Corridor Bridge	2	wastewater	6.319	0.143	0.293	0.097	0.016	0.000206	0.016669	1.2e-05	1e-06
+Actinobacteria|Phoenicibacter	Rare (<10% prev)	0	human_gut	-4.809	0.051	0.007	0.013	0.0	0.000252	0.0	7e-06	0.0
+Actinobacteria|Quadrisphaera	Specialist (Ag. Soil)	1	agricultural_soil	-4.155	0.006	0.043	0.097	0.234	1e-06	1e-06	9e-06	0.000204
+Actinobacteria|Raoultibacter	Specialist (Wastewater)	1	wastewater	1.016	0.034	0.2	0.013	0.0	7e-06	1.6e-05	0.0	0.0
+Actinobacteria|Rhodococcus	Directional Corridor Bridge	3	wastewater	3.074	0.04	0.664	0.374	0.484	1.4e-05	0.002184	0.000478	0.0003
+Actinobacteria|Rothia	Disjunct / Non-Adjacent	3	agricultural_soil	-3.948	0.331	0.136	0.084	0.121	9.6e-05	1e-05	2.1e-05	0.000411
+Actinobacteria|Saccharopolyspora	Specialist (Ag. Soil)	1	agricultural_soil	-3.128	0.006	0.007	0.097	0.161	1e-06	0.0	6e-06	7e-05
+Actinobacteria|Slackia	Rare (<10% prev)	0	human_gut	-3.397	0.097	0.029	0.026	0.048	3.4e-05	1e-06	1e-06	4e-06

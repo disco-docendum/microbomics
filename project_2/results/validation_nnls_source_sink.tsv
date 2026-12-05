@@ -1,0 +1,5 @@
+	human_gut	wastewater	freshwater	agricultural_soil
+human_gut	0.0	99.9	0.0	0.1
+wastewater	10.1	0.0	68.8	21.1
+freshwater	0.0	84.4	0.0	15.6
+agricultural_soil	0.2	62.3	37.5	0.0
