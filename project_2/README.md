@@ -13,7 +13,7 @@ Incremental top-up for study_manifest.tsv:
 - Preserves all verified studies already downloaded in ./raw_tables/
 - Allows MGnify Pipeline 5.0 and 4.1 (both use MAPseq + SILVA 132 SSU taxonomy)
 - Combines biome lineage queries + text search queries for Wastewater and Freshwater
-- Prints explicit skip diagnostics and full verification cards for every accepted study
+- Prints skip diagnostics and full verification cards for every accepted study
 
 ### 02_preprocess_corridor:
 
@@ -22,7 +22,7 @@ and export Relative Abundance and CLR-transformed matrices for corridor analysis
 
 ### 03_corridor_bridge_metrics:
 
-Compute leak-free Microbial Ecological Corridor metrics on processed MGnify tables:
+Microbial Ecological Corridor metrics on processed MGnify tables:
 - Cross-study Aitchison & Bray-Curtis biome distances + variance partitioning (R^2)
 - Cross-study k-NN similarity graph & shortest-path Bridge Betweenness Centrality
 - Study-level permutation null test (1,000 shuffles) & Leave-One-Study-Out (LOSO) audit
@@ -30,7 +30,7 @@ Compute leak-free Microbial Ecological Corridor metrics on processed MGnify tabl
 
 ### 04_validation_and_figures:
 
-Comprehensive leak-free validation & slide-ready figures for the
+Validation and slide-ready figures for the
 4-Biome Microbial Ecological Corridor (Human Gut <-> Wastewater <-> Freshwater <-> Ag. Soil)
 
 Checks performed:
